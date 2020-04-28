@@ -18,7 +18,7 @@
 ![image](https://user-images.githubusercontent.com/58303547/80493409-458c2e00-895d-11ea-821d-b74fb946bbbe.png)
 ### Calculator - SplashScreenQuit
 ![image](https://user-images.githubusercontent.com/58303547/80493457-56d53a80-895d-11ea-8a7b-e0b4a6191e5b.png)
-### Calculator Test Table
+## Calculator Test Table
 | Test     | Values  | Expected | Actual |
 |----------|---------|----------|--------|
 | Add      | 8 & 4   | 12       | 12     |
