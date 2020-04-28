@@ -1,5 +1,7 @@
 ## Tasks 3.2 - Screenshots
-## PizzaShop - Small No Toppings
+### PizzaShop - OnLoad
+![image](https://user-images.githubusercontent.com/58303547/80522717-ec37f500-8984-11ea-874e-b162a63edc9b.png)
+### PizzaShop - Small No Toppings
 ![image](https://user-images.githubusercontent.com/58303547/80522137-f7d6ec00-8983-11ea-8909-8322273a6864.png)
 ### PizzaShop - Medium No Toppings
 ![image](https://user-images.githubusercontent.com/58303547/80522166-09b88f00-8984-11ea-8d4b-f521a7a6f34a.png)
