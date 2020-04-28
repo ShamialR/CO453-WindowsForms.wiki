@@ -1,6 +1,6 @@
 ## Tasks 2.1 to 2.8 - Screenshots
 ### RPS - SplashScreen
-![image](https://user-images.githubusercontent.com/58303547/80515170-6c585d80-8979-11ea-9292-0668d771154a.png)
+![image](https://user-images.githubusercontent.com/58303547/80523292-bb0bf480-8985-11ea-986c-e3c1d1cb01a6.png)
 ### RPS - OnLoad
 ![image](https://user-images.githubusercontent.com/58303547/80515352-be00e800-8979-11ea-823b-7be6e3f5facb.png)
 ### RPS - Rock vs Rock
