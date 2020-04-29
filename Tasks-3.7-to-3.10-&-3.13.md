@@ -1,22 +1,22 @@
 ## Tasks 3.7 to 3.10 & 3.13
-### ## Mypad - OnLoad:
+### Mypad - OnLoad:
 
-### ## MyPad - Typing
+### MyPad - Typing
 
-### ## Mypad - ScrollBar:
+### Mypad - ScrollBar:
 
-### ## Mypad - Cut:
+### Mypad - Cut:
 
-### ## Mypad - Copy and Paste:
+### Mypad - Copy and Paste:
 
-### ## Mypad - Undo:
+### Mypad - Undo:
 
-### ## Mypad - FontStyle:
+### Mypad - FontStyle:
 
-### ## Mypad - BackgroundColour:
+### Mypad - BackgroundColour:
 
-### ## Mypad - ForeColour:
+### Mypad - ForeColour:
 
-### ## Mypad - FileSave:
+### Mypad - FileSave:
 
-### ## Mypad - FileOpen:
+### Mypad - FileOpen:
