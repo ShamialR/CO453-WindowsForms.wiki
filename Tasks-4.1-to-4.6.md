@@ -14,3 +14,15 @@
 ### Tipster - Tip Mad - $5000 Bill - 5 People - 20% Tip
 ![image](https://user-images.githubusercontent.com/58303547/80650699-63948400-8a6c-11ea-9d56-52cb7cbda451.png)
 ### Tipster Test Table
+| Test       | Values                          | Expected | Actual      |
+|------------|---------------------------------|----------|-------------|
+| No Tipping | £100 | 1 Person                 | £100     | £100        |
+| No Tipping | £100 | 3 Person                 | £33.33   | £33.3333334 |
+| No Tipping | £100 | 5 Person                 | £20      | £20         |
+| No Tipping | £100 | 10 Person                | £10      | £10         |
+| No Tipping | £777 | 6 Person                 | £129.5   | £129.5      |
+| Tipping    | £100 | 10 Person | Normal Tip   | £11      | £11         |
+| Tipping    | £100 | 10 Person | Generous Tip | £11.5    | £11.5       |
+| Tipping    | £100 | 10 Person | Mad Tip      | £12      | £12         |
+| Tipping    | £777 | 7 Person | Normal Tip    | £122.1   | £122.1      |
+| Tipping    | £777 | 7 Person | Mad Tip       | £133.2   | £133.2      |
